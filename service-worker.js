@@ -1,4 +1,4 @@
-const CACHE_NAME = 'Green -pwa-cache-v6';
+const CACHE_NAME = 'Green -pwa-cache-v7';
 const urlsToCache = [
     '/Saltmarsh/',
     '/Saltmarsh/index.html',
